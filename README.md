@@ -1,95 +1,102 @@
-# Hi, I'm Lebohang 👋
 
-I'm a BSc Informatics student at UNISA and a Data Engineering Bootcamp student at BrightLearn, based in Cape Town, South Africa 🇿🇦.
+# Hi, I'm Lebohang Peace Letsela 👋
 
-I'm building practical experience in **data engineering and analytics**, with a focus on SQL, Python, ETL pipelines, data warehousing, dimensional modelling, and business intelligence.
+I'm a BSc Informatics student at UNISA, a BrightLearn Data Engineering Bootcamp graduate, and a South African Navy professional based in Cape Town, South Africa.
 
-I enjoy working through the full data journey: understanding raw data, investigating data quality issues, transforming it into reliable datasets, and preparing it for analysis and reporting.
+I'm transitioning into data engineering, combining professional experience in maritime operations and leadership with practical skills in database development, ETL, data warehousing and analytics.
+
+My focus is on building reliable data pipelines that transform raw data into validated, business-ready information.
 
 ## 🛠️ Technical Skills
 
-**Data Engineering & Databases**
-- SQL
-- SQL Server
-- PostgreSQL
-- MySQL
-- SSIS
-- ETL Pipelines
+### Data Engineering & Databases
+- SQL and T-SQL
+- SQL Server, PostgreSQL and MySQL
+- ETL Pipelines and SSIS
 - Data Warehousing
-- Dimensional Modelling
+- Medallion Architecture
+- Dimensional Modelling and Star Schema
+- Data Profiling and Data Quality Validation
 
-**Programming**
-- Python
-- C++
+### Programming & Cloud
+- Python fundamentals
+- Power Query and M Language
+- AWS S3 and IAM fundamentals
+- Git and GitHub
 
-**Analytics & Visualisation**
-- Power BI
+### Analytics & Business Intelligence
+- Microsoft Excel
+- PivotTables, PivotCharts and Slicers
 - Looker Studio
-- Excel
+- Power BI (currently developing)
 
-**Tools**
-- Git & GitHub
-- VS Code
-- SQL Server Management Studio
-- DBeaver
-- Draw.io
+## 🚀 Featured Projects
 
-## 🚚 Featured Project: Logistics Data Warehouse
+### 🚚 Logistics Data Warehouse
 
-An end-to-end data warehousing project built using the **Medallion Architecture (Bronze → Silver → Gold)** to transform raw logistics data into structured datasets for analytics and reporting.
+A collaborative end-to-end logistics data warehouse using the Medallion Architecture (Bronze → Silver → Gold).
 
-### Current Progress
+- SQL Server data warehouse development
+- Data profiling and transformation
+- Stored procedures and analytical views
+- Collaborative Python ETL and AWS S3 integration
+- Data quality validation and automated testing
+- GitHub pull requests and code review
 
-- Designed the data warehouse architecture and dimensional models.
-- Loaded raw customer, shipment, and logistics performance datasets into the Bronze layer.
-- Profiled source data and investigated data quality issues.
-- Cleaned and standardised data in the Silver layer.
-- Handled malformed records, inconsistent values, data type issues, and duplicates.
-- Built Gold dimension and fact views for analytics.
-- Used SQL joins to integrate dimensional and transactional data.
-- Implemented Python-based ETL components for extraction, Bronze loading, database connectivity, logging, and pipeline orchestration through project collaboration.
-- Documented architecture, transformations, and data quality decisions.
+[View Project](https://github.com/Letsela07/logistics_data_warehouse)
 
-**Current stage:** Gold layer views completed. Further ETL automation and analytics development in progress.
+### 📊 Retail Sales Analytics
 
-🔗 [View the Logistics Data Warehouse](https://github.com/Letsela07/logistics_data_warehouse)
+An Excel and Power Query analytics project transforming messy synthetic retail data into validated datasets and interactive business reporting.
 
-## 📂 Other Projects
+- 3,045 raw records transformed into 3,000 unique orders
+- Parameterised, refreshable Power Query ETL pipeline
+- Ten data quality validation checks
+- Financial KPI reconciliation
+- Interactive Excel dashboard
+- Architecture and technical documentation
 
-### 📊 Job Salary Analysis
+[View Project](https://github.com/Letsela07/Retail_Sales_Analytics)
 
-Analysed **250,000 salary records** using MySQL and Looker Studio to explore salary patterns across job roles, locations, experience levels, education, and company sizes.
+### 🛒 Retail Sales Data Warehouse
 
-🔗 [View the Job Salary Analysis](https://github.com/Letsela07/job-salary-analysis)
+A PostgreSQL data warehousing project demonstrating staging, ETL, dimensional modelling, fact tables and dimension tables.
 
-### 🛒 Retail Sales Data Engineering Capstone
+[View Project](https://github.com/Letsela07/retail_sales_data_warehouse)
 
-Built a retail sales data engineering project using PostgreSQL, staging tables, dimensional modelling, dimensions, and fact tables to apply data warehousing and ETL concepts.
+### 💰 Global Job Salary Analysis
 
-🔗 [View the Retail Sales Capstone](https://github.com/Letsela07/retails_capstone)
+Analysed 250,000 salary records using MySQL and Looker Studio to investigate global compensation patterns.
+
+[View Project](https://github.com/Letsela07/job-salary-analysis)
 
 ### 🏦 Banking SQL Project
 
-Designed and implemented a relational banking database containing customers, accounts, branches, and transactions while applying SQL and relational database modelling concepts.
+A relational banking database project covering customers, accounts, branches and transactions.
 
-🔗 [View the Banking SQL Project](https://github.com/Letsela07/banking-sql-project)
+[View Project](https://github.com/Letsela07/banking-sql-project)
 
-## 📚 Currently Learning & Building
+## 📚 Currently Developing
 
-- Advanced SQL and data transformation
+- Advanced SQL
 - Python for Data Engineering
-- SSIS and ETL pipeline development
-- Data Warehousing and Dimensional Modelling
-- Power BI
-- Cloud Data Engineering
+- Power BI and DAX
+- AWS Cloud Data Engineering
+- PySpark
+- Pipeline Automation and Orchestration
+
+## 🎓 Education & Professional Development
+
+- BSc Informatics — UNISA (Expected 2027)
+- Data Engineering Bootcamp — BrightLearn (Completed 2026)
+- South African Navy — 2018 to Present
 
 ## 🎯 Career Direction
 
-I'm working toward opportunities in **Data Engineering, Data Analysis, and Business Intelligence**, with a particular interest in building reliable data pipelines and data warehouse solutions.
-
-My long-term goal is to develop the skills required to design, automate, and maintain reliable data platforms that turn raw data into useful information for decision-making.
+Seeking opportunities in Junior Data Engineering, Data Analytics and Business Intelligence, with a particular interest in maritime, logistics and enterprise data platforms.
 
 ## 🤝 Connect With Me
 
-📍 Cape Town, South Africa  
-💼 [LinkedIn](https://www.linkedin.com/in/lebohang-letsela)
+- Location: Cape Town, South Africa
+- [LinkedIn](https://www.linkedin.com/in/lebohang-letsela)
+- [Portfolio](https://letselalebohang.lovable.app)
