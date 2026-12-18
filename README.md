@@ -45,6 +45,20 @@ A collaborative end-to-end logistics data warehouse using the Medallion Architec
 
 [View Project](https://github.com/Letsela07/logistics_data_warehouse)
 
+### 🏦 Customer360 Data Warehouse
+
+An end-to-end data warehouse capstone project using SQL
+Server and SQL Server Integration Services (SSIS) to
+integrate customer-related data for analytical reporting.
+
+- Source data profiling
+- Data quality assessment
+- ETL pipeline development
+- Data warehousing and dimensional modelling
+- Integration of customer-related datasets
+
+[View Project](https://github.com/Letsela07/customer360_data_warehouse)
+
 ### 📊 Retail Sales Analytics
 
 An Excel and Power Query analytics project transforming messy synthetic retail data into validated datasets and interactive business reporting.
